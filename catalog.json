@@ -30,9 +30,25 @@
     {"id":"prod-cca18928-024","name":"Basic Item 24","category":"electronics","price":35.04,"stock":53,"rating":3.3}
   ],
   "aggregations": {
+    "clothing": {
+      "count": 5,
+      "inventoryValue": 174282.59
+    },
+    "books": {
+      "count": 6,
+      "inventoryValue": 175513.95
+    },
+    "home": {
+      "count": 4,
+      "inventoryValue": 109295.37
+    },
     "electronics": {
       "count": 4,
       "inventoryValue": 40208.56
+    },
+    "sports": {
+      "count": 5,
+      "inventoryValue": 141296.04
     }
   }
 }
